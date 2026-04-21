@@ -1,0 +1,18 @@
+2026-04-22T00:18:09 | INFO     | ============================================================
+2026-04-22T00:18:09 | INFO     | JOB START — 2026-04-21T18:48:09.446188Z
+2026-04-22T00:18:09 | INFO     | ============================================================
+2026-04-22T00:18:09 | INFO     | Loading config from: config.yaml
+2026-04-22T00:18:09 | INFO     | Config loaded — seed=42, window=5, version=v1
+2026-04-22T00:18:09 | INFO     | Random seed set to 42 (deterministic run)
+2026-04-22T00:18:09 | INFO     | Loading dataset from: C:\Users\prana\OneDrive\Desktop\MLOps\data.csv
+2026-04-22T00:18:09 | DEBUG    | Single-column parse detected — stripping outer quotes and re-parsing.
+2026-04-22T00:18:09 | INFO     | Dataset loaded — 10000 rows, 7 columns.
+2026-04-22T00:18:09 | INFO     | Computing rolling mean with window=5 ...
+2026-04-22T00:18:09 | DEBUG    | Rolling mean computed. NaN rows (warm-up): 4
+2026-04-22T00:18:09 | INFO     | Generating binary signals ...
+2026-04-22T00:18:09 | INFO     | Signals generated — valid rows: 9996, signal=1: 4989, signal=0: 5007
+2026-04-22T00:18:09 | INFO     | Metrics written to metrics.json
+2026-04-22T00:18:09 | INFO     | rows_processed=9996, signal_rate=0.4991, latency_ms=98ms
+2026-04-22T00:18:09 | INFO     | ============================================================
+2026-04-22T00:18:09 | INFO     | JOB END — status=success
+2026-04-22T00:18:09 | INFO     | ============================================================
